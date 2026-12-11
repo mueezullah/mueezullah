@@ -1,6 +1,6 @@
 <h1 align="center"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hey! I'm <span >Mueez</span></h1>
 
-<h3 align="center">🚀 CS'26 | Full-Stack Developer | DSA</h3>
+<h3 align="center">🚀 Associate Software Engineer </h3>
 
 <div align='center'>
   
@@ -12,7 +12,7 @@
 
 ###
 
-<p align="left">I'm a Computer Science undergraduate. Currently in my 8th semester of my Bachelor's program, I'm on a journey to explore the world of technology and development. I'm Passionate to learn new things and explore my inner potential.</p>
+<p align="left">I'm a Computer Science graduate. I build 3 full-stack web apps and handle everything from the UI to deployment. I've also solved DSA problems to sharpen my problem solving. I'm open to full-stack roles in Pakistan and remote.</p>
 
 ###
 
@@ -23,11 +23,11 @@
 <p align="left">
   - 🔭 Building full-stack apps with <strong>React</strong>, <strong>Node.js</strong>, <strong>Express</strong>, <strong>PostgreSQL</strong> and more
   <br>
-  - 📚 Solving DSA problems in <strong>C++</strong>
-  <br>
   - ⚙️ Deploying with <strong>Docker</strong>, <strong>AWS (Serverless)</strong> and <strong>GitHub Actions</strong> CI/CD
   <br>
   - 🧠 Deepening core CS fundamentals (OS, DBMS, Networks) for interviews
+  <br>
+  - 📚 Solving DSA problems in <strong>C++</strong>
 </p>
 
 ###
@@ -37,7 +37,7 @@
 ###
 
 <p align="left">
-  - Solved 350+ DSA problems across multiple platforms, currently active on LeetCode
+  - Solved 500+ DSA problems across multiple platforms, currently active on LeetCode
   <br>
   - Scored 84.6 percentile nationwide among final-year CS graduates (HEC-certified)
 </p>
@@ -117,67 +117,43 @@
 
 <div>
   <table border="0" style="border: none;">
-    <!--Email-->
-    <tr style="border: none;">
-      <!-- Icon/Badge Column -->
-      <td align="center" valign="middle" style="border: none; padding-right: 8px;">
-        <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Icon" height="24">
-      </td>
-      <!-- Title Column -->
-      <td align="left" valign="middle" style="border: none; padding-right: 8px;">
-        <b>Email</b>
-      </td>
-      <!-- Link Column -->
-      <td align="left" valign="middle" style="border: none;">
-        <a href="mailto:mueezullahip8@gmail.com">mueezullahip8@gmail.com</a>
-      </td>
-    </tr>
-    <!--LinkedIn-->
-    <tr style="border: none;">
-      <!-- Icon/Badge Column -->
-      <td align="center" valign="middle" style="border: none; padding-right: 8px;">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Icon" height="24">
-      </td>
-      <!-- Title Column -->
-      <td align="left" valign="middle" style="border: none; padding-right: 8px;">
-        <b>LinkedIn</b>
-      </td>
-      <!-- Link Column -->
-      <td align="left" valign="middle" style="border: none;">
-        <a href="https://www.linkedin.com/in/mueezullah">Connect with me on LinkedIn</a>
-      </td>
-    </tr>
-    <!--LeetCode-->
-    <tr style="border: none;">
-      <!-- Icon/Badge Column -->
-      <td align="center" valign="middle" style="border: none; padding-right: 8px;">
-        <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Icon" height="24">
-      </td>
-      <!-- Title Column -->
-      <td align="left" valign="middle" style="border: none; padding-right: 8px;">
-        <b>LeetCode</b>
-      </td>
-      <!-- Link Column -->
-      <td align="left" valign="middle" style="border: none;">
-        <a href="https://leetcode.com/u/MueezX/">Visit LeetCode Profile</a>
-      </td>
-    </tr>
-    <!--Discord-->
-    <!-- <tr style="border: none;"> -->
-      <!-- Icon/Badge Column -->
-      <!-- <td align="center" valign="middle" style="border: none; padding-right: 8px;"> -->
-        <!-- <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Icon" height="24"> -->
-      <!-- </td> -->
-      <!-- Title Column -->
-      <!-- <td align="left" valign="middle" style="border: none; padding-right: 8px;">
-        <b>Discord</b>
-      </td> -->
-      <!-- Link Column -->
-      <!-- <td align="left" valign="middle" style="border: none;">
-        <bold>Username: <code>wixardx</code></bold>
-      </td> -->
-    <!-- </tr> -->
-  </table>
+  <tr style="border: none;">
+    <td align="center" valign="middle" style="border: none; padding-right: 8px;">
+      <img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Icon" height="24">
+    </td>
+    <td align="left" valign="middle" style="border: none; padding-right: 8px;"><b>Portfolio</b></td>
+    <td align="left" valign="middle" style="border: none;">
+      <a href="mueez-portfolio-six.vercel.app">View Portfolio</a>
+    </td>
+  </tr>
+  <tr style="border: none;">
+    <td align="center" valign="middle" style="border: none; padding-right: 8px;">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Icon" height="24">
+    </td>
+    <td align="left" valign="middle" style="border: none; padding-right: 8px;"><b>Email</b></td>
+    <td align="left" valign="middle" style="border: none;">
+      <a href="mailto:mueezz.ullah@gmail.com">mueezz.ullah@gmail.com</a>
+    </td>
+  </tr>
+  <tr style="border: none;">
+    <td align="center" valign="middle" style="border: none; padding-right: 8px;">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Icon" height="24">
+    </td>
+    <td align="left" valign="middle" style="border: none; padding-right: 8px;"><b>LinkedIn</b></td>
+    <td align="left" valign="middle" style="border: none;">
+      <a href="https://www.linkedin.com/in/mueezullah">Connect with me on LinkedIn</a>
+    </td>
+  </tr>
+  <tr style="border: none;">
+    <td align="center" valign="middle" style="border: none; padding-right: 8px;">
+      <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Icon" height="24">
+    </td>
+    <td align="left" valign="middle" style="border: none; padding-right: 8px;"><b>LeetCode</b></td>
+    <td align="left" valign="middle" style="border: none;">
+      <a href="https://leetcode.com/u/MueezX/">Visit LeetCode Profile</a>
+    </td>
+  </tr>
+</table>
 </div>
 
 <br>
