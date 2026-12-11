@@ -123,7 +123,7 @@
     </td>
     <td align="left" valign="middle" style="border: none; padding-right: 8px;"><b>Portfolio</b></td>
     <td align="left" valign="middle" style="border: none;">
-      <a href="mueez-portfolio-six.vercel.app">View Portfolio</a>
+      <a href="https://mueez-portfolio-six.vercel.app">View Portfolio</a>
     </td>
   </tr>
   <tr style="border: none;">
